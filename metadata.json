@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase",
+  "description": "Comprehensive Higher Education Attendance and Section Management Suite with role-based dashboards for HODs, Mentors, and Students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
